@@ -1,0 +1,203 @@
+# Hand labels. Codes: sc=scent ef=effectiveness tx=texture rx=skin_hair_reaction pk=packaging va=value
+# qd=quality_durability dl=delivery au=authenticity sz=size_quantity eu=ease_of_use ap=appearance
+# Sentiment: + positive, - negative, ~ mixed. "-" alone after the id means no aspect mentioned.
+g001 va- sz-
+g002 va+ qd- ap+ dl+ au+
+g003 tx- qd-
+g004 rx-
+g005 qd+ ap+ tx+
+g006 ef-
+g007 va+ sz+
+g008 tx- sz+
+g009 ef-
+g010 ap- dl- sz+
+g011 dl-
+g012 ef-
+g013 ap- sz-
+g014 ef-
+g015 ef+
+g016 sz+
+g017 ef- qd-
+g018 ef- qd+
+g019 ef+ ap- qd+ eu-
+g020 sz- ef-
+g021 ef+ eu+
+g022 ef+
+g023 ap- sz+
+g024 tx- rx- ap+ qd+
+g025 ef+ qd+ va+ eu+
+g026 ef+ eu-
+g027 ef~
+g028 ap+ qd+
+g029 ap- sz-
+g030 sc+ tx+ rx+
+g031 eu-
+g032 sz- ap+
+g033 sc+ pk+ au+ va+
+g034 qd-
+g035 ef+ tx+
+g036 pk-
+g037 ef+
+g038 ef+
+g039 tx~ qd- sz+ ap+ au-
+g040 ef+ eu+ qd-
+g041 eu- qd+
+g042 eu+ sc+ tx+ dl+
+g043 ef-
+g044 va+ qd+ sz- ap+
+g045 qd- eu- va- sz+
+g046 eu- ap-
+g047 qd- ef+
+g048 ef+
+g049 ef-
+g050 ef+ qd-
+g051 sc- ef+
+g052 qd- va- sz-
+g053 sc~
+g054 ap+ sz-
+g055 eu~ sz+
+g056 ef- va- eu-
+g057 tx- ef-
+g058 qd+ sz-
+g059 sc- ef+
+g060 ef+ qd- eu-
+g061 sz- va- sc~
+g062 sc+ ef~
+g063 ef~
+g064 sz- ap+
+g065 tx- rx-
+g066 ef+ ap+
+g067 ef+ va+
+g068 ef-
+g069 qd+ va+ sz+
+g070 eu+ va+ sz+ qd- ef+
+g071 va+
+g072 ef- tx+
+g073 ap- qd+
+g074 sc- au- va-
+g075 tx+ ef+
+g076 qd- ef+ va+
+g077 qd-
+g078 ef- ap-
+g079 sc+ eu- va- sz-
+g080 ap-
+g081 sc+ ef~
+g082 tx+ sc+ sz+ ap+
+g083 -
+g084 ef+
+g085 qd- ef- tx+
+g086 qd- ap+
+g087 ef-
+g088 ef+
+g089 qd- sz- eu- tx-
+g090 eu+ qd-
+g091 ef+
+g092 ap+ ef-
+g093 qd- va-
+g094 sz-
+g095 rx+ ef+
+g096 va+ qd~ sz-
+g097 ef- qd- eu-
+g098 rx+
+g099 eu~ ap+ va- ef~
+g100 qd- tx-
+g101 eu- ef-
+g102 ef-
+g103 ap+ sz-
+g104 sz+
+g105 rx- va- qd-
+g106 qd- sc- ef-
+g107 pk-
+g108 rx- tx+ ap-
+g109 qd- eu- ef- tx+
+g110 ef+
+g111 tx-
+g112 ap- qd-
+g113 eu- tx-
+g114 ef+ tx+
+g115 ap+ sz- eu-
+g116 va+ eu+ qd-
+g117 va-
+g118 ef+ va+ sc-
+g119 qd-
+g120 au- tx-
+g121 qd- ef~
+g122 ef- eu-
+g123 ef-
+g124 eu+
+g125 dl- ef+
+g126 qd- sz+
+g127 rx- ap- dl- qd-
+g128 ap+ sz+ eu-
+g129 sc- ef~ tx- rx+ qd-
+g130 va+ ap~
+g131 qd- ap- va-
+g132 ap-
+g133 ef- qd- eu-
+g134 sc+ tx~ ef+ eu~
+g135 qd-
+g136 ef-
+g137 va+ tx+ qd+
+g138 eu+
+g139 ef+ qd+
+g140 qd-
+g141 qd- va- au-
+g142 qd-
+g143 ef-
+g144 sc+ ef+
+g145 ap+
+g146 qd+ sz+ ef+
+g147 ap+ eu+ qd- va+ pk+
+g148 eu+ ap+ tx+
+g149 tx- ef~
+g150 ef+ pk+ tx+
+g151 ap+
+g152 tx- eu- ap+ ef-
+g153 ef-
+g154 ap- tx- eu-
+g155 qd+ va+
+g156 tx- eu- ef- dl+
+g157 qd+ ef+ eu+
+g158 ap-
+g159 sc- qd~
+g160 ap+ qd- sz- eu+
+g161 au- qd-
+g162 qd- rx- tx-
+g163 ap+ pk+
+g164 sc-
+g165 qd+ ap- ef+
+g166 ap-
+g167 qd- va- ap-
+g168 ap+ sz+ tx+
+g169 ef-
+g170 ef~
+g171 ap+ tx-
+g172 qd-
+g173 sz- va-
+g174 sz-
+g175 qd-
+g176 tx- au-
+g177 qd-
+g178 sc+ pk+ ef- va-
+g179 eu- tx- ef-
+g180 ef+ ap+ sz+
+g181 eu+ qd+ va+
+g182 sc+ sz+ ef+
+g183 va- dl+ sz+
+g184 au- ef+
+g185 tx+ sz+ ap+ dl+
+g186 ef+ qd- sz+
+g187 eu- ef-
+g188 sz-
+g189 ap+ tx+ qd-
+g190 ef-
+g191 qd-
+g192 qd+ tx-
+g193 va+ dl+
+g194 qd-
+g195 qd- ef+ dl-
+g196 ap+ eu-
+g197 eu-
+g198 ef- tx- va-
+g199 qd+ ap+ eu+
+g200 ef+

@@ -1,0 +1,7 @@
+line-length = 130
+
+[lint]
+select = ["E", "F", "W", "I"]
+
+[lint.per-file-ignores]
+"src/baseline.py" = ["E501"]  # keyword regexes read better on one line

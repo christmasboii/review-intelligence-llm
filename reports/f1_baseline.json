@@ -1,0 +1,22 @@
+{
+  "baseline_text_only": {
+    "aspect_precision": 0.639,
+    "aspect_recall": 0.682,
+    "aspect_f1": 0.66,
+    "pair_precision": 0.335,
+    "pair_recall": 0.357,
+    "pair_f1": 0.346,
+    "sentiment_acc_on_matched": 0.524,
+    "n_reviews": 200
+  },
+  "baseline_with_star_fallback": {
+    "aspect_precision": 0.639,
+    "aspect_recall": 0.682,
+    "aspect_f1": 0.66,
+    "pair_precision": 0.454,
+    "pair_recall": 0.485,
+    "pair_f1": 0.469,
+    "sentiment_acc_on_matched": 0.711,
+    "n_reviews": 200
+  }
+}

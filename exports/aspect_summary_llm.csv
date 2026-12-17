@@ -1,0 +1,13 @@
+aspect,mention_rate,neg_share_of_mentions,mentions,avg_rating_when_negative,avg_rating_when_positive
+effectiveness,0.3564,0.232,2129,1.8441,4.7046
+quality_durability,0.3159,0.4568,1887,2.2053,4.7745
+appearance,0.2442,0.2433,1459,2.169,4.427
+texture,0.2379,0.2801,1421,2.4648,4.6409
+value,0.2241,0.3734,1339,1.946,4.6553
+ease_of_use,0.2169,0.3102,1296,2.6119,4.7207
+size_quantity,0.1808,0.4657,1080,2.7336,4.6912
+scent,0.1229,0.2439,734,2.2905,4.6042
+packaging,0.1019,0.5205,609,2.6183,4.6569
+delivery,0.068,0.4606,406,1.8984,4.3538
+skin_hair_reaction,0.0624,0.4799,373,2.2514,4.7684
+authenticity,0.0343,0.9268,205,1.5684,4.6

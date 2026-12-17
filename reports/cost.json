@@ -1,10 +1,26 @@
 {
+  "gemini-3.1-flash-lite (gold)": {
+    "reviews": 200,
+    "calls_per_1k": 50.0,
+    "input_tokens_per_1k": 95980,
+    "output_tokens_per_1k": 73885,
+    "api_seconds_per_1k": 208,
+    "price_on_free_tier_usd": 0
+  },
   "gemma-4-31b-it (gold)": {
     "reviews": 200,
     "calls_per_1k": 50.0,
     "input_tokens_per_1k": 95980,
     "output_tokens_per_1k": 79615,
     "api_seconds_per_1k": 8445,
+    "price_on_free_tier_usd": 0
+  },
+  "gemini-3.1-flash-lite (sample)": {
+    "reviews": 5996,
+    "calls_per_1k": 50.0,
+    "input_tokens_per_1k": 93513,
+    "output_tokens_per_1k": 78123,
+    "api_seconds_per_1k": 284,
     "price_on_free_tier_usd": 0
   },
   "keyword baseline": {

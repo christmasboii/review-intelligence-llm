@@ -1,0 +1,11 @@
+{
+  "aspect_precision": 0.76,
+  "aspect_recall": 0.677,
+  "aspect_f1": 0.717,
+  "pair_precision": 0.641,
+  "pair_recall": 0.571,
+  "pair_f1": 0.604,
+  "sentiment_acc_on_matched": 0.842,
+  "n_reviews": 200,
+  "train_reviews": 5974
+}

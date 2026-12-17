@@ -1,0 +1,15 @@
+{
+  "gemma-4-31b-it (gold)": {
+    "reviews": 200,
+    "calls_per_1k": 50.0,
+    "input_tokens_per_1k": 95980,
+    "output_tokens_per_1k": 79615,
+    "api_seconds_per_1k": 8445,
+    "price_on_free_tier_usd": 0
+  },
+  "keyword baseline": {
+    "reviews": 1000,
+    "cpu_seconds_per_1k": 0.63,
+    "price_usd": 0
+  }
+}

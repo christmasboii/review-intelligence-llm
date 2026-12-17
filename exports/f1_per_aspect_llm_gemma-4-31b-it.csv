@@ -1,0 +1,13 @@
+aspect,support,predicted,f1,f1_with_sentiment,kappa
+scent,21,19,0.95,0.95,0.944
+effectiveness,87,85,0.93,0.814,0.878
+texture,40,44,0.881,0.81,0.849
+skin_hair_reaction,11,12,0.957,0.957,0.954
+packaging,7,10,0.824,0.824,0.816
+value,37,49,0.837,0.837,0.794
+quality_durability,72,77,0.913,0.846,0.861
+delivery,11,9,0.9,0.9,0.895
+authenticity,9,10,0.737,0.737,0.724
+size_quantity,42,39,0.938,0.864,0.923
+ease_of_use,43,42,0.894,0.776,0.866
+appearance,51,52,0.951,0.932,0.935

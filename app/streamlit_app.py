@@ -44,33 +44,33 @@ with tabs[0]:
     fig = px.bar(neg, x="impact_stars_per_review", y="aspect", orientation="h",
                  labels={"impact_stars_per_review": "stars per review", "aspect": ""},
                  title="Negative mentions: average stars lost per review")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
     fig2 = px.scatter(neg, x="share_of_reviews", y="coef_stars", text="aspect",
                       labels={"share_of_reviews": "share of reviews with a negative mention",
                               "coef_stars": "stars when mentioned negatively (vs not mentioned)"},
                       title="How often vs how much")
     fig2.update_traces(textposition="top center")
-    st.plotly_chart(fig2, use_container_width=True)
+    st.plotly_chart(fig2, width="stretch")
     if fit:
         st.caption(f"OLS of star rating on aspect × sentiment indicators, robust (HC3) errors. n = {fit['n']:,}, "
                    f"R² = {fit['r2']}. Associations, not causal effects. Tags come from the review text only; "
                    "the star rating was hidden from the tagger.")
-    st.dataframe(d.round(3), use_container_width=True, hide_index=True)
+    st.dataframe(d.round(3), width="stretch", hide_index=True)
 
 with tabs[1]:
     s = pd.read_csv(EX / f"aspect_summary_{source}.csv")
     c1, c2 = st.columns(2)
     c1.plotly_chart(px.bar(s, x="aspect", y="mention_rate", title="Share of reviews mentioning the aspect"),
-                    use_container_width=True)
+                    width="stretch")
     c2.plotly_chart(px.bar(s.sort_values("neg_share_of_mentions", ascending=False), x="aspect",
-                           y="neg_share_of_mentions", title="Of those mentions, share negative"), use_container_width=True)
-    st.dataframe(s.round(3), use_container_width=True, hide_index=True)
+                           y="neg_share_of_mentions", title="Of those mentions, share negative"), width="stretch")
+    st.dataframe(s.round(3), width="stretch", hide_index=True)
 
 with tabs[2]:
     t = pd.read_csv(EX / f"aspect_trend_{source}.csv")
     pick = st.multiselect("Aspects", list(ASPECTS), default=["quality_durability", "value", "authenticity", "delivery"])
     st.plotly_chart(px.line(t[t.aspect.isin(pick)], x="month", y="neg_rate", color="aspect",
-                            title="Share of reviews with a negative mention, by quarter"), use_container_width=True)
+                            title="Share of reviews with a negative mention, by quarter"), width="stretch")
 
 with tabs[3]:
     rows = []
@@ -86,7 +86,7 @@ with tabs[3]:
     if rows:
         df = pd.DataFrame(rows)
         cols = ["tagger", "aspect_f1", "pair_f1", "sentiment_acc_on_matched", "aspect_precision", "aspect_recall"]
-        st.dataframe(df[[c for c in cols if c in df]], use_container_width=True, hide_index=True)
+        st.dataframe(df[[c for c in cols if c in df]], width="stretch", hide_index=True)
         st.caption("aspect F1: was the aspect found? pair F1: aspect found with the right sentiment. "
                    "Gold: 200 reviews, 431 aspect labels, stratified 40 per star rating.")
     cost = jload(REP / "cost.json")

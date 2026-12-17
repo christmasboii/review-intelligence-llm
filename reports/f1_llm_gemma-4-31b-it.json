@@ -1,0 +1,18 @@
+{
+  "aspect_precision": 0.891,
+  "aspect_recall": 0.926,
+  "aspect_f1": 0.908,
+  "pair_precision": 0.83,
+  "pair_recall": 0.863,
+  "pair_f1": 0.846,
+  "sentiment_acc_on_matched": 0.932,
+  "n_reviews": 200,
+  "model": "gemma-4-31b-it",
+  "reviews_tagged": 200,
+  "calls": 10,
+  "invalid_items": 0,
+  "missing_items": 0,
+  "in_tokens_per_review": 96,
+  "out_tokens_per_review": 80,
+  "seconds_per_review": 8.445
+}
